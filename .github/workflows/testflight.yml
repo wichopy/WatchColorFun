@@ -18,7 +18,7 @@ on:
 jobs:
   testflight:
     name: Archive & Upload watchOS App to TestFlight
-    runs-on: macos-15
+    runs-on: macos-26
 
     steps:
       - name: Checkout repository
@@ -104,6 +104,14 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO
+
+          # Replace Apple's prebuilt stub identifier (com.apple.MessagesApplicationStub)
+          # with the real Bundle Identifiers before exportArchive re-signs for App Store Connect
+          codesign --force --sign - --identifier "${BUNDLE_ID}.watchkitapp" \
+            build/WatchColorFun.xcarchive/Products/Applications/WatchColorFun.app/Watch/WatchColorFunWatchApp.app
+          codesign --force --sign - --identifier "$BUNDLE_ID" \
+            build/WatchColorFun.xcarchive/Products/Applications/WatchColorFun.app
+          codesign -dv build/WatchColorFun.xcarchive/Products/Applications/WatchColorFun.app
           cat build/WatchColorFun.xcarchive/Info.plist
           find build/WatchColorFun.xcarchive/Products -maxdepth 4
 
