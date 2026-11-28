@@ -143,7 +143,11 @@ jobs:
             -exportOptionsPlist build/ExportOptions.plist \
             -authenticationKeyPath "$KEY_FILE" \
             -authenticationKeyID "$APPSTORE_KEY_ID" \
-            -authenticationKeyIssuerID "$APPSTORE_ISSUER_ID"
+            -authenticationKeyIssuerID "$APPSTORE_ISSUER_ID" || {
+              echo "=== IDEDistribution logs ==="
+              find /var/folders -name "IDEDistribution*.log" 2>/dev/null -exec sh -c 'echo "--- $1 ---"; cat "$1"' _ {} \;
+              exit 1
+            }
 
       - name: Clean up signing materials
         if: always()
