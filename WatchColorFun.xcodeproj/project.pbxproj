@@ -1,0 +1,394 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23779A04DEE2D2D1BA71CB99 /* ArtworkCanvasRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38053716CB8C90CE83D151A7 /* ArtworkCanvasRenderer.swift */; };
+		48B2AFBCFC41600FC4FCC9CF /* ColoringCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6F05EFE13FD6866D7FF6C5C /* ColoringCanvasView.swift */; };
+		4ADADD18E03C1933ED713A47 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E2046D72839C3EBDD3E7DA /* AppViewModel.swift */; };
+		4DDE0DE2D8F9D77EE25A4763 /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA8CB14E77794B0B307F74FF /* ConfettiView.swift */; };
+		56DA0B6EDDD704141D5305BB /* WatchColorCore in Frameworks */ = {isa = PBXBuildFile; productRef = FACF85F60FD5C68053107059 /* WatchColorCore */; };
+		695E41CB136ED9E6EECDE0F6 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBCFCEDC9820ABD3A98F0B7 /* GalleryView.swift */; };
+		807A0E9F3D057A047AC969A8 /* ColorPaletteSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93AED67B8C6733AD224141C /* ColorPaletteSheet.swift */; };
+		8F8EC74FE34CF8A6365DF2B2 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A3B7CDC1207CD5D64E0C1F /* HapticManager.swift */; };
+		B5CC29F38F24BECF223D888F /* WatchColorFunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F061230B8602029F072AEEEF /* WatchColorFunApp.swift */; };
+		F3DDD1D25C3CD720743416C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 778E9CFCCA7D9AFD244D84E1 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		268531885B2EE50EA5A2D3CD /* WatchColorFun */ = {isa = PBXFileReference; lastKnownFileType = folder; name = WatchColorFun; path = .; sourceTree = SOURCE_ROOT; };
+		38053716CB8C90CE83D151A7 /* ArtworkCanvasRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkCanvasRenderer.swift; sourceTree = "<group>"; };
+		4F0A320059E30D5D9A07AD05 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		63A3B7CDC1207CD5D64E0C1F /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		68E2046D72839C3EBDD3E7DA /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		778E9CFCCA7D9AFD244D84E1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A93AED67B8C6733AD224141C /* ColorPaletteSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPaletteSheet.swift; sourceTree = "<group>"; };
+		B6F05EFE13FD6866D7FF6C5C /* ColoringCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColoringCanvasView.swift; sourceTree = "<group>"; };
+		DDBCFCEDC9820ABD3A98F0B7 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		F061230B8602029F072AEEEF /* WatchColorFunApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchColorFunApp.swift; sourceTree = "<group>"; };
+		FA8CB14E77794B0B307F74FF /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		FB81486570AC4ED44469DB8F /* WatchColorFun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchColorFun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7C69FB867460C90F86CA3FEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56DA0B6EDDD704141D5305BB /* WatchColorCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19D57C7E0E89C32457F70B6F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FB81486570AC4ED44469DB8F /* WatchColorFun.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5FF5075D27297B303B22DC10 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				68E2046D72839C3EBDD3E7DA /* AppViewModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6E425C8B0DACAAD08C00F6A3 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				268531885B2EE50EA5A2D3CD /* WatchColorFun */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		A3D66A696BDA298B0581EE4E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				38053716CB8C90CE83D151A7 /* ArtworkCanvasRenderer.swift */,
+				B6F05EFE13FD6866D7FF6C5C /* ColoringCanvasView.swift */,
+				A93AED67B8C6733AD224141C /* ColorPaletteSheet.swift */,
+				FA8CB14E77794B0B307F74FF /* ConfettiView.swift */,
+				DDBCFCEDC9820ABD3A98F0B7 /* GalleryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D000448C89DB1ECF7E6CCAB2 /* WatchColorFunWatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				778E9CFCCA7D9AFD244D84E1 /* Assets.xcassets */,
+				4F0A320059E30D5D9A07AD05 /* Info.plist */,
+				F061230B8602029F072AEEEF /* WatchColorFunApp.swift */,
+				5FF5075D27297B303B22DC10 /* Models */,
+				E26351EFAEC80F080CDEB40E /* Services */,
+				A3D66A696BDA298B0581EE4E /* Views */,
+			);
+			path = WatchColorFunWatchApp;
+			sourceTree = "<group>";
+		};
+		D8E280F8337890ABFC1E2824 = {
+			isa = PBXGroup;
+			children = (
+				6E425C8B0DACAAD08C00F6A3 /* Packages */,
+				D000448C89DB1ECF7E6CCAB2 /* WatchColorFunWatchApp */,
+				19D57C7E0E89C32457F70B6F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E26351EFAEC80F080CDEB40E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				63A3B7CDC1207CD5D64E0C1F /* HapticManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		94F1799F996882AB23236ECA /* WatchColorFun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FC8739B70898A50715FB001 /* Build configuration list for PBXNativeTarget "WatchColorFun" */;
+			buildPhases = (
+				9739551B9175E0390D3FE0C2 /* Sources */,
+				B8C136317E896086EBF9C6B4 /* Resources */,
+				7C69FB867460C90F86CA3FEB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WatchColorFun;
+			packageProductDependencies = (
+				FACF85F60FD5C68053107059 /* WatchColorCore */,
+			);
+			productName = WatchColorFun;
+			productReference = FB81486570AC4ED44469DB8F /* WatchColorFun.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0733142F2D64667ABA864E70 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 3CEA53DB53A233930094C11E /* Build configuration list for PBXProject "WatchColorFun" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D8E280F8337890ABFC1E2824;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C1DCF54C489B1B1107AFA731 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 19D57C7E0E89C32457F70B6F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				94F1799F996882AB23236ECA /* WatchColorFun */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8C136317E896086EBF9C6B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3DDD1D25C3CD720743416C5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9739551B9175E0390D3FE0C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4ADADD18E03C1933ED713A47 /* AppViewModel.swift in Sources */,
+				23779A04DEE2D2D1BA71CB99 /* ArtworkCanvasRenderer.swift in Sources */,
+				807A0E9F3D057A047AC969A8 /* ColorPaletteSheet.swift in Sources */,
+				48B2AFBCFC41600FC4FCC9CF /* ColoringCanvasView.swift in Sources */,
+				4DDE0DE2D8F9D77EE25A4763 /* ConfettiView.swift in Sources */,
+				695E41CB136ED9E6EECDE0F6 /* GalleryView.swift in Sources */,
+				8F8EC74FE34CF8A6365DF2B2 /* HapticManager.swift in Sources */,
+				B5CC29F38F24BECF223D888F /* WatchColorFunApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0F28520E11AF6F11C1611B02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchColorFunWatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchcolorfun.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		2F1A7EDD06A5B091AA051B04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WatchColorFunWatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.watchcolorfun.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		737F89938796E275FC5276A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		F3E1178E4FB5E1C4A0F649CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3CEA53DB53A233930094C11E /* Build configuration list for PBXProject "WatchColorFun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				737F89938796E275FC5276A7 /* Debug */,
+				F3E1178E4FB5E1C4A0F649CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4FC8739B70898A50715FB001 /* Build configuration list for PBXNativeTarget "WatchColorFun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F28520E11AF6F11C1611B02 /* Debug */,
+				2F1A7EDD06A5B091AA051B04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C1DCF54C489B1B1107AFA731 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FACF85F60FD5C68053107059 /* WatchColorCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WatchColorCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0733142F2D64667ABA864E70 /* Project object */;
+}

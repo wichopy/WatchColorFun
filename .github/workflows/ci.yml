@@ -1,0 +1,41 @@
+name: Build & Test watchOS App
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  watchos-build:
+    name: Test Core & Build watchOS App
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Inspect Xcode and watchOS SDKs
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: Run WatchColorCore unit tests
+        run: swift test
+
+      - name: Build Apple Watch app (watchOS Simulator)
+        run: |
+          xcodebuild build \
+            -project WatchColorFun.xcodeproj \
+            -scheme WatchColorFun \
+            -configuration Debug \
+            -destination 'generic/platform=watchOS Simulator' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Upload built watchOS Simulator app artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WatchColorFun-watchOS-Simulator-App
+          path: build/DerivedData/Build/Products/Debug-watchsimulator/WatchColorFun.app
+          if-no-files-found: error
