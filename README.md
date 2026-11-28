@@ -42,3 +42,19 @@ If you modify `project.yml`, regenerate the Xcode project with [XcodeGen](https:
 ```bash
 xcodegen generate
 ```
+
+## Deploying to TestFlight (GitHub Actions)
+
+This repository includes `.github/workflows/testflight.yml` to build, sign, and upload the Apple Watch app directly to TestFlight without needing Xcode locally:
+
+1. Register `com.wichopy.watchcolorfun` (or your preferred Bundle ID) in **Apple Developer Portal** and create the app record in **App Store Connect**.
+2. Add these repository secrets under **Settings → Secrets and variables → Actions**:
+   - `APPLE_TEAM_ID` — 10-character Apple Developer Team ID
+   - `APPSTORE_ISSUER_ID` — App Store Connect API Issuer ID
+   - `APPSTORE_KEY_ID` — App Store Connect API Key ID
+   - `APPSTORE_PRIVATE_KEY` — Full contents of the downloaded `.p8` key file
+   - `DIST_CERT_BASE64` — Base64-encoded Apple Distribution `.p12` certificate
+   - `DIST_CERT_PASSWORD` — Password for the `.p12` certificate
+   - `PROVISION_PROFILE_BASE64` — Base64-encoded App Store Connect `.mobileprovision` profile
+3. Trigger a TestFlight build via **Actions → Deploy to TestFlight → Run workflow** (or push a version tag like `v1.0.0`).
+4. Install **Color Fun** via the **TestFlight** app on your iPhone (with **Show App on Apple Watch** enabled).
